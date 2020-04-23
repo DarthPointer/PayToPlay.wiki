@@ -10,6 +10,6 @@ There are 2 sliders can be found in PAW menu of an egine in editor. The numbers 
 
 - resourceExcessCoeff - determines when engine fails with 100% chance. It is (1 + resiurceExcessCoeff) * setRatedTime (see it in the PAW).
 
-- resourceCostReatio - determines maintenance cost for fully deprived engine. It means that you will have to pay (costPenaltyForBurnTime + baseCost) * resourceCostRatio provided that you recover an engine that has been burnt for "you die" time.
+- maintenanceAtRatedBurnCoeff - makes maintenance cost (baseCost + costRatedTimePenalty) * maintenanceAtRatedBurnCoeff * (usedBurnTime / setRatedTime)
 
 - nuumbers for ignitiond do the same things. Ignitions do not cost anything to restore and do NOT affect calculations of burn time related values.
