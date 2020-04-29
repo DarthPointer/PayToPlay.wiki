@@ -1,3 +1,5 @@
+## The basics
+
 There are 2 sliders can be found in PAW menu of an egine in editor. The numbers from config how the sliders affect engine stats. The player chooses extraBurnTimePercent and extraIgnitionsPercent.
 
 - baseRatedTime - the minimal and default rated burn time in seconds.
@@ -12,4 +14,14 @@ There are 2 sliders can be found in PAW menu of an egine in editor. The numbers 
 
 - maintenanceAtRatedBurnCoeff - makes maintenance cost (baseCost + costRatedTimePenalty) * maintenanceAtRatedBurnCoeff * (usedBurnTime / setRatedTime)
 
-- nuumbers for ignitiond do the same things. Ignitions do not cost anything to restore and do NOT affect calculations of burn time related values.
+- nuumbers for ignitions do the same things. Ignitions do not cost anything to restore and do NOT affect calculations of burn time related values. Setting baseIgnitions to -1 turns off ignition-related stuff.
+
+## Multimode engines
+
+There is a special way to treat engines with a stock switching module. If an engine has two modules for different mods and a stock switcher, you can define some values in the EngineDecay module. There are three lists - decayRates (float), ignitionsUsage ("bool") and ignitionsOnSwitch ("bool"). The separator is ';'.
+
+- decayRates shows how fast the engine gets outworn when running a certain mode ("1; 2" makes the primary mode use "one second" of "burn time" per second, while the second causes a twice faster decay)
+
+- ignitionsUsage determines which modes need consume ignitions on starting and will not be available if the engine is stopped and 0 ignitions left (0; 1 makes the primary mode "non-ignited", the secondary consumes ignition if turned on after the engine has been STOPPED)
+
+- ignitionsOnSwitch determines if switching the modes while RUNNING the engine takes an ignition (1; 0 makes switching from primary to secondary consume an ignition while switching back does not do it).
