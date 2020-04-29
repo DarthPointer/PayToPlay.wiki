@@ -14,7 +14,7 @@ There are 2 sliders can be found in PAW menu of an egine in editor. The numbers 
 
 - maintenanceAtRatedBurnCoeff - makes maintenance cost (baseCost + costRatedTimePenalty) * maintenanceAtRatedBurnCoeff * (usedBurnTime / setRatedTime)
 
-- nuumbers for ignitions do the same things. Ignitions do not cost anything to restore and do NOT affect calculations of burn time related values. Setting baseIgnitions to -1 turns off ignition-related stuff.
+- numbers for ignitions do the same things. Ignitions do not cost anything to restore and do NOT affect calculations of burn time related values. Setting baseIgnitions to -1 turns off ignition-related stuff.
 
 ## Multimode engines
 
