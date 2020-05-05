@@ -10,8 +10,8 @@ Welcome to the PayToPlay wiki!
 ## Features
 - Engines fail if they run for too long
 - Engines have limited ignitions (Engine Ignitior integration is to be done)
-- These tweaks increase engine's cost and mass
 - "Rated burn time" and number of ignitions can be configured while editing a vessel
+- These tweaks increase engine's cost and mass
 - Ignitions have 0.05% chance to be wasted and 0.05% chance to cause a failure
 - 5% of failures cause engine destruction
 - Recovered engines improve "reliability", reducing early failure chance
