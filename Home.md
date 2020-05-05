@@ -12,7 +12,7 @@ Welcome to the PayToPlay wiki!
 - Engines have limited ignitions (Engine Ignitior integration is to be done)
 - "Rated burn time" and number of ignitions can be configured while editing a vessel
 - These tweaks increase engine's cost and mass
-- Ignitions have 0.05% chance to be wasted and 0.05% chance to cause a failure
+- Ignitions have a 0.05% chance to be wasted and a 0.05% chance to cause a failure
 - 5% of failures cause engine destruction
 - Recovered engines improve "reliability", reducing early failure chance
 - It makes sense to have 4-6 burn tests before using a recently developed engine
