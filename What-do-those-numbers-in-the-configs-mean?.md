@@ -2,9 +2,9 @@
 
 There are 2 sliders can be found in PAW menu of an egine in editor. The numbers from config how the sliders affect engine stats. The player chooses extraBurnTimePercent and extraIgnitionsPercent.
 
-- baseRatedTime - the minimal and default rated burn time in seconds.
+- topBaseRatedTime - the minimal and default rated burn time in seconds at maximum reliability progress.
 
-- maxRatedTime - the maximum of rated time you can set.
+- topMaxRatedTime - the maximum of rated time you can set at maximum reliability progress.
 
 - maxCostRatedTimeCoeff - determines cost penalty based on extra duration. Linear groth based on chosen extra burn time percent. CostRatedTimePenalty = baseCost * maxCostRatedTimeCoeff * extraBurnTimePercent / 100
 
