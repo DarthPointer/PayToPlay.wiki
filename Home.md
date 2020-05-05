@@ -1,1 +1,19 @@
 Welcome to the PayToPlay wiki!
+
+## Pay Attention!
+- MM is a dependency
+- KCT is recommended for "full" experience
+- Kerbalism is supported (its modules are removed from engines)
+- KSP versions 1.8.x and 1.9.x are supported
+- You can build the mod for lower versions (at least I'm sure source code is compatible with 1.7.x)
+
+## Features
+- Engines fail if they run for too long
+- Engines have limited ignitions (Engine Ignitior integration is to be done)
+- These tweaks increase engine's cost and mass
+- "Rated burn time" and number of ignitions can be configured while editing a vessel
+- Ignitions have 0.05% chance to be wasted and 0.05% chance to cause a failure
+- 5% of failures cause engine destruction
+- Recovered engines improve "reliability", reducing early failure chance
+- It makes sense to have 4-6 burn tests before using a recently developed engine
+- Some sort of engine stats [configuration](https://github.com/DarthPointer/PayToPlay/wiki/What-do-those-numbers-in-the-configs-mean%3F)
