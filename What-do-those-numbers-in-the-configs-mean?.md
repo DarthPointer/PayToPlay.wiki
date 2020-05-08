@@ -25,3 +25,7 @@ There is a special way to treat engines with a stock switching module. If an eng
 - ignitionsUsage determines which modes need consume ignitions on starting and will not be available if the engine is stopped and 0 ignitions left (0; 1 makes the primary mode "non-ignited", the secondary consumes ignition if turned on after the engine has been STOPPED)
 
 - ignitionsOnSwitch determines if switching the modes while RUNNING the engine takes an ignition (1; 0 makes switching from primary to secondary consume an ignition while switching back does not do it).
+
+## SRBs and other engines with no failures while burning
+
+Set topBaseRatedTime to "-1" and baseIgnitions NOT to "-1", useSRBCost = true. It will switch off failures while burning, keep ignition faiures on and use a different maintenance cost model (a must since we have no rated time). It sets maintenance cost to the one of "rated burn" if the engine has been ignitied for once at least. For usual SRBs reignition does no sense. Modules with baseIgnitions equal to maxIgnitions remove ignition-related stuff from the PAW. Setting both to "1" make you pay for each reuse.
