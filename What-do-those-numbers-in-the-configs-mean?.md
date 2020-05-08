@@ -10,8 +10,6 @@ There are 2 sliders can be found in the PAW menu of an egine in editor. The numb
 
 - maxMassRatedTimeCoeff - the same but for part's mass.
 
-- resourceExcessCoeff - determines when engine fails with 100% chance. It is (1 + resiurceExcessCoeff) * setRatedTime (see it in the PAW).
-
 - maintenanceAtRatedBurnCoeff - makes maintenance cost (baseCost + costRatedTimePenalty) * maintenanceAtRatedBurnCoeff * (usedBurnTime / setRatedTime)
 
 - numbers for ignitions do the same things. Ignitions do not cost anything to restore and do NOT affect calculations of burn time related values. Setting baseIgnitions to -1 turns off ignition-related stuff.
