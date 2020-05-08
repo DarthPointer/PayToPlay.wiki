@@ -1,6 +1,6 @@
 ## The basics
 
-There are 2 sliders can be found in PAW menu of an egine in editor. The numbers from config how the sliders affect engine stats. The player chooses extraBurnTimePercent and extraIgnitionsPercent.
+There are 2 sliders can be found in the PAW menu of an egine in editor. The numbers from config how the sliders affect engine stats. The player chooses extraBurnTimePercent and extraIgnitionsPercent.
 
 - topBaseRatedTime - the minimal and default rated burn time in seconds at maximum reliability progress.
 
