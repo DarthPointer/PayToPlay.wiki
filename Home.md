@@ -14,6 +14,7 @@ Welcome to the PayToPlay wiki!
 - These tweaks increase engine's cost and mass
 - Ignitions have a 0.05% chance to be wasted and a 0.05% chance to cause a failure
 - 5% of failures cause engine destruction
+- Speical treatment for SRBs (failures only on ignitions), see how to turn it on [here](https://github.com/DarthPointer/PayToPlay/wiki/What-do-those-numbers-in-the-configs-mean%3F) or provided configs.
 - Recovered engines improve "reliability", reducing early failure chance
 - It makes sense to have 4-6 burn tests before using a recently developed engine
 - Some sort of engine stats [configuration](https://github.com/DarthPointer/PayToPlay/wiki/What-do-those-numbers-in-the-configs-mean%3F)
