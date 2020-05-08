@@ -16,6 +16,8 @@ There are 2 sliders can be found in PAW menu of an egine in editor. The numbers 
 
 - numbers for ignitions do the same things. Ignitions do not cost anything to restore and do NOT affect calculations of burn time related values. Setting baseIgnitions to -1 turns off ignition-related stuff.
 
+- subtractResourcesCost is used for engines with resources that "affect default cost" (stock's logic "we determine full cost and resources decrease the cost on being used"), relevant for Twin-Boar and SRBs.
+
 ## Multimode engines
 
 There is a special way to treat engines with a stock switching module. If an engine has two modules for different mods and a stock switcher, you can define some values in the EngineDecay module. There are three lists - decayRates (float), ignitionsUsage ("bool") and ignitionsOnSwitch ("bool"). The separator is ';'.
