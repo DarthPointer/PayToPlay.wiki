@@ -22,7 +22,7 @@ There is a special way to treat engines with a stock switching module. If an eng
 
 - decayRates shows how fast the engine gets outworn when running a certain mode ("1; 2" makes the primary mode use "one sec" of "burn time" per second, while the second causes a twice faster decay)
 
-- ignitionsUsage determines which modes need consume ignitions on starting and will not be available if the engine is stopped and 0 ignitions left (0; 1 makes the primary mode "non-ignited", the secondary consumes ignition if turned on after the engine has been STOPPED)
+- ignitionsUsage determines which modes consume ignitions on starting and will not be available if the engine is stopped and 0 ignitions left (0; 1 makes the primary mode "non-ignited", the secondary consumes ignition if turned on after the engine has been STOPPED)
 
 - ignitionsOnSwitch determines if switching the modes while RUNNING the engine takes an ignition (1; 0 makes switching from primary to secondary consume an ignition while switching back does not do it).
 
