@@ -20,7 +20,7 @@ There are 2 sliders can be found in the PAW menu of an egine in editor. The numb
 
 There is a special way to treat engines with a stock switching module. If an engine has two modules for different mods and a stock switcher, you can define some values in the EngineDecay module. There are three lists - decayRates (float), ignitionsUsage ("bool") and ignitionsOnSwitch ("bool"). The separator is ';'.
 
-- decayRates shows how fast the engine gets outworn when running a certain mode ("1; 2" makes the primary mode use "one second" of "burn time" per second, while the second causes a twice faster decay)
+- decayRates shows how fast the engine gets outworn when running a certain mode ("1; 2" makes the primary mode use "one sec" of "burn time" per second, while the second causes a twice faster decay)
 
 - ignitionsUsage determines which modes need consume ignitions on starting and will not be available if the engine is stopped and 0 ignitions left (0; 1 makes the primary mode "non-ignited", the secondary consumes ignition if turned on after the engine has been STOPPED)
 
