@@ -12,9 +12,12 @@ Welcome to the PayToPlay wiki!
 - Engines have limited ignitions (Engine Ignitior integration is to be done)
 - "Rated burn time" and number of ignitions can be configured while editing a vessel
 - These tweaks increase engine's cost and mass
-- Ignitions have a 0.05% chance to be wasted and a 0.05% chance to cause a failure
-- 5% of failures cause engine destruction
-- Speical treatment for SRBs (failures only on ignitions), see how to turn it on [here](https://github.com/DarthPointer/PayToPlay/wiki/What-do-those-numbers-in-the-configs-mean%3F#srbs-and-other-engines-with-no-failures-while-burning) or provided configs.
+- Ignitions have configurable chances to be wasted and to cause a failure
+- Configurable chanse of engine destruction on failure
+- Speical treatment for SRBs (failures only on ignitions), see how to turn it on [here](https://github.com/DarthPointer/PayToPlay/wiki/What-do-those-numbers-in-the-configs-mean%3F#srbs-and-other-engines-with-no-failures-while-burning) or provided configs
+- Ignition failure, failure on ignition and destruction on failure probability depend on reliability progress
 - Recovered engines improve "reliability", reducing early failure chance
+- Procedural S/HRBs have separate reliability progress for "models". In order to gain usage experience on further recovery, press "Set as a New Model" button (if it is present)
+- Configurable thrust and diameter margins for procedural S/HRB "models"
 - It makes sense to have 4-6 burn tests before using a recently developed engine
 - Some sort of engine stats [configuration](https://github.com/DarthPointer/PayToPlay/wiki/What-do-those-numbers-in-the-configs-mean%3F)
