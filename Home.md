@@ -9,7 +9,7 @@ Welcome to the PayToPlay wiki!
 
 ## Features
 - Engines fail if they run for too long
-- Engines have limited ignitions (Engine Ignitior integration is to be done)
+- Engines have limited ignitions (Engine Ignitior can be installed to add ullage, ignition limits stay under P2P control)
 - "Rated burn time" and number of ignitions can be configured while editing a vessel
 - These tweaks increase engine's cost and mass
 - Ignitions have configurable chances to be wasted and to cause a failure
