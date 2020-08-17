@@ -4,7 +4,7 @@ Welcome to the PayToPlay wiki!
 - MM is a dependency
 - KCT is recommended for "full" experience
 - Kerbalism is supported (its modules are removed from engines)
-- KSP versions 1.8.x and 1.9.x are supported
+- KSP versions 1.8.x, 1.9.x, 1.10.x are supported
 - You can build the mod for lower versions (at least I'm sure source code is compatible with 1.7.x)
 
 ## Features
