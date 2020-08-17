@@ -26,6 +26,10 @@ There is a special way to treat engines with a stock switching module. If an eng
 
 - ignitionsOnSwitch determines if switching the modes while RUNNING the engine takes an ignition (1; 0 makes switching from primary to secondary consume an ignition while switching back does not do it).
 
+- maxIgnitionRestoreCoeff determines how much money will it take to restore ignitions. The "coeff" is multiplied by base engine cost + cost for extra ignitions. Setting extra ignitions you make the engine heavier and more expensive, full ignition restoring cost grow but (with default configs) each ignition cheaper (you pay only for used ignitions when restoring).
+
+- maxFailureFixCostCoeff limits how much you will have to pay to bring the engine back into working condition after a failure (above the regular maintenance for burn time). Multiplied by full engine cost (base + extra ignitions and burn time "penalties"). Minimum failure fixing cost is half the max. 
+
 ## SRBs and other engines with no failures while burning
 
 Set topBaseRatedTime to "-1" and baseIgnitions NOT to "-1", useSRBCost = true. It will switch off failures while burning, keep ignition faiures on and use a different maintenance cost model (a must since we have no rated time). It sets maintenance cost to the one of "rated burn" if the engine has been ignitied for once at least. For usual SRBs reignition does no sense. Modules with baseIgnitions equal to maxIgnitions remove ignition-related stuff from the PAW. Setting both to "1" make you pay for each reuse.
