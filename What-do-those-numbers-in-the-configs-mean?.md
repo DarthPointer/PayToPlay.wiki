@@ -34,4 +34,4 @@ There is a special way to treat engines with a stock switching module. If an eng
 
 ## SRBs and other engines with no failures while burning
 
-Set topBaseRatedTime to "-1" and baseIgnitions NOT to "-1", useSRBCost = true. It will switch off failures while burning, keep ignition faiures on and use a different maintenance cost model (a must since we have no rated time). It sets maintenance cost to the one of "rated burn" if the engine has been ignitied for once at least. For usual SRBs reignition does no sense. Modules with baseIgnitions equal to maxIgnitions remove ignition-related stuff from the PAW. Setting both to "1" make you pay for each reuse.
+Set topBaseRatedTime to "-1" and baseIgnitions NOT to "-1", useSRBCost = true. It will switch off failures while burning, keep ignition faiures on and use a different maintenance cost model (a must since we have no rated time). It sets maintenance cost to the one of "rated burn" if the engine has been ignitied for once at least. For usual SRBs reignition does no sense. Modules with baseIgnitions equal to maxIgnitions remove ignition-related stuff from the PAW. Setting both to "1" makes you pay for each reuse.
