@@ -16,7 +16,7 @@ There are 2 sliders can be found in the PAW menu of an egine in editor. The numb
 
 - subtractResourcesCost is used for engines with resources that "affect default cost" (stock's logic "we determine full cost and resources decrease the cost on being used"), relevant for Twin-Boar and SRBs.
 
-- subjectToProgress is bool. True is default, set it to false to make chosen engine not use reliability progress system. Provided configs set the sTP = false for SRBs and long-burnt engines (ion and nuclear).
+- subjectToProgress is bool. True is default, set it to false to make chosen engine not use reliability progress system (in other words - start at full reliability). Provided configs set the sTP = false for SRBs and long-burnt engines (ion and nuclear).
 
 ## Multimode engines
 
