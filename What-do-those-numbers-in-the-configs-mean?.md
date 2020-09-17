@@ -16,9 +16,11 @@ There are 2 sliders can be found in the PAW menu of an egine in editor. The numb
 
 - subtractResourcesCost is used for engines with resources that "affect default cost" (stock's logic "we determine full cost and resources decrease the cost on being used"), relevant for Twin-Boar and SRBs.
 
+- subjectToProgress is bool. True is default, set it to false to make chosen engine not use reliability progress system. Provided configs set the sTP = false for SRBs and long-burnt engines (ion and nuclear).
+
 ## Multimode engines
 
-There is a special way to treat engines with a stock switching module. If an engine has two modules for different mods and a stock switcher, you can define some values in the EngineDecay module. There are three lists - decayRates (float), ignitionsUsage ("bool") and ignitionsOnSwitch ("bool"). The separator is ';'.
+There is a special way to treat engines with a stock switching module. If an engine has two modules for different modes and a stock switcher, you can define some values in the EngineDecay module. There are three lists - decayRates (float), ignitionsUsage ("bool") and ignitionsOnSwitch ("bool"). The separator is ';'.
 
 - decayRates shows how fast the engine gets outworn when running a certain mode ("1; 2" makes the primary mode use "one sec" of "burn time" per second, while the second causes a twice faster decay)
 
