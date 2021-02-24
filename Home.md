@@ -22,3 +22,4 @@ Welcome to the PayToPlay wiki!
 - It makes sense to have 4-6 burn tests before using a recently developed engine
 - You get no refunds for used engines. To make craft reusing useful, reuse your vehichles via KCT recovery. More info [here](https://github.com/DarthPointer/PayToPlay/wiki/Engine-degradaion)
 - Some sort of engine stats [configuration](https://github.com/DarthPointer/PayToPlay/wiki/What-do-those-numbers-in-the-configs-mean%3F)
+- [Sibling Reliability Progress](wiki/Sibling-Reliability)
