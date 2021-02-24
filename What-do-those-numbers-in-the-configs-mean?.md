@@ -14,9 +14,13 @@ There are 2 sliders can be found in the PAW menu of an egine in editor. The numb
 
 - numbers for ignitions do the same things. Ignitions do not cost anything to restore and do NOT affect calculations of burn time related values. Setting baseIgnitions to -1 turns off ignition-related stuff.
 
+- ignitionIssuesChanceScale is to tweak down chance of failures connected with ignition for particular engines. It multiplies "luck test success thresholds". Uptweaking the issues chance is STRONGLY NOT RECOMMENDED, so keep this number between 0 and 1. Provided configs set it to 0.1 for SRB-tagged engines (P2P's autopatch by tag system).
+
 - subtractResourcesCost is used for engines with resources that "affect default cost" (stock's logic "we determine full cost and resources decrease the cost on being used"), relevant for Twin-Boar and SRBs.
 
 - subjectToProgress is bool. True is default, set it to false to make chosen engine not use reliability progress system (in other words - start at full reliability). Provided configs set the sTP = false for SRBs and long-burnt engines (ion and nuclear).
+
+- engineModelId can be set to a non-empty string to override default behavior that uses part's name as modelId to track the reliability progress.
 
 ## Multimode engines
 
